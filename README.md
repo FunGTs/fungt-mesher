@@ -34,7 +34,7 @@ Users must obtain their own copy of the TripoSR model weights and comply with
 the applicable license. After downloading the weights, set their directory
 through the `MODEL_PATH` environment variable as shown above.
 
-The model directory must contain `weights.json` and all binary tensor files
+The model directory must contain `weights.json`, available in the root folder of this repo, and all binary tensor files
 referenced by that manifest:
 
 ```text
