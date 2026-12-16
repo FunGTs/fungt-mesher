@@ -71,6 +71,8 @@ FunGTMesher::FunGTMesher() {
                                      m_vendor, m_backend, true);
   m_queue = flib::sycl_handler::get_queue(m_backend_name);
   flib::sycl_handler::get_device_info(m_backend_name);
+  // Enable joint-matrix dispatch.
+  flib::sycl_handler::enable_joint_matrix(m_backend_name);
 }
 
 void FunGTMesher::generate(const std::string &path_image,
